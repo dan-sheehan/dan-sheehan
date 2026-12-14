@@ -1,7 +1,5 @@
 # Danny Sheehan
 
-**Professionally non-technical. Recreationally technical. Still trying to find the difference.**
-
 I work in customer success and spend my free time building things with AI coding tools, usually to solve my own problems or figure out how something works.
 
 ## things i've built
